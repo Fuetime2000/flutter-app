@@ -1,0 +1,2 @@
+- [x] Investigate the Gradle issue
+- [x] Propose a solution to the user
